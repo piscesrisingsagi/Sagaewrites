@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You</title>
+
+<style>
+/* ===== Romantic Minimalist Design ===== */
+body {
+    font-family: "Georgia", serif;
+    background: #f8f6f4;
+    color: #2f2f2f;
+    max-width: 700px;
+    margin: auto;
+    padding: 50px 25px;
+}
+
+/* Password screen */
+#lock {
+    text-align: center;
+    margin-top: 150px;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+    width: 220px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 18px;
+    margin-left: 8px;
+    background: #2f2f2f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+
+/* Blog content */
+#content {
+    display: none;
+}
+
+h1 {
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+h2 {
+    margin-top: 50px;
+    font-weight: normal;
+}
+
+p {
+    line-height: 1.8;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.date {
+    font-size: 14px;
+    color: #777;
+}
+
+footer {
+    margin-top: 80px;
+    font-size: 14px;
+    color: #888;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PASSWORD GATE -->
+<div id="lock">
+    <h1>For You</h1>
+    <p>Enter the password</p>
+    <input type="password" id="password">
+    <button onclick="unlock()">Open</button>
+</div>
+
+<!-- BLOG CONTENT -->
+<div id="content">
+    <h1>For You</h1>
+
+    <p class="date">January 2026</p>
+
+    <p>
+        I made this space quietly.
+        Not for the world.
+        Just for you.
+    </p>
+
+    <h2>First Entry</h2>
+    <p>
+        Some days I don’t know how to say things out loud,
+        so I leave them here instead.
+    </p>
+
+    <h2>Second Entry</h2>
+    <p>
+        This is where my thoughts slow down
+        and learn how to breathe.
+    </p>
+
+<h3>ILY</h3>
+<p>
+always you
+</p>
+
+<a href="4.html">First Letter</a><br>
+
+
+    <footer>
+        Always yours.
+    </footer>
+</div>
+
+<script>
+/* ===== Simple Password Protection ===== */
+function unlock() {
+    const correctPassword = "onlyyou"; // 🔐 CHANGE THIS
+    const entered = document.getElementById("password").value;
+
+    if (entered === correctPassword) {
+        document.getElementById("lock").style.display = "none";
+        document.getElementById("content").style.display = "block";
+    } else {
+        alert("Wrong password");
+    }
+}
+</script>
+
+</body>
+</html>
